@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grani — мастерская брендов</title>
+    <meta name="description" content="Grani — мастерская брендов: техническая и дизайнерская поддержка типографий и полиграфический инжиниринг для поставщиков материалов.">
+    <link rel="preload" href="assets/fonts/didona-web.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/AGLettericaUltraCompressedC.otf" as="font" type="font/otf" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="page">
+
+    <header class="hero" id="top">
+        <img class="hero__bg" src="assets/img/main-banner.png" alt="" width="1155" height="1155">
+        <img class="hero__veil" src="assets/img/upper-menu-vector.svg" alt="" width="1155" height="226">
+
+        <nav class="site-nav navbar navbar-expand-md" aria-label="Основное меню">
+            <a class="site-nav__logo navbar-brand" href="#top">
+                <img src="assets/img/logo.png" alt="Мастерская брендов Grani" width="253" height="104">
+            </a>
+            <button class="site-nav__toggler navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="site-nav__collapse collapse navbar-collapse" id="mainMenu">
+                <ul class="site-nav__menu navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#about">О нас</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Услуги</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cases">Кейсы</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Проекты</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+                    <li class="nav-item site-nav__cta"><a class="nav-link" href="#contacts">Обсудить проект</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="hero__content">
+            <h1 class="hero__title">
+                <span class="hero__line"><span class="hero__words">Grani&nbsp;— пространство,</span></span>
+                <span class="hero__line"><span class="hero__words">где</span> <span class="hero__accent">вдохновение</span></span>
+                <span class="hero__line"><span class="hero__words">обретает форму</span><span class="hero__copy" aria-hidden="true">©</span></span>
+            </h1>
+            <a class="btn-blob btn-blob--dark hero__btn" href="#contacts"><span>Обсудить проект</span></a>
+        </div>
+    </header>
+
+    <section class="promo" id="services">
+        <img class="promo__bg" src="assets/img/main-banner-bottom-bg.svg" alt="" width="1155" height="546">
+        <a class="round-badge promo__badge" href="#projects">
+            <img src="assets/img/badge-projects.svg" alt="Проекты" width="120" height="129">
+        </a>
+        <h2 class="promo__title section-title">
+            Техническая<br>
+            и&nbsp;дизайнерская<br>
+            поддержка типографий:<br>
+            от идеи до<br>
+            безупречного тиража
+        </h2>
+    </section>
+
+    <section class="features" id="about">
+        <div class="steps" id="stepsServices">
+            <div class="steps__item">
+                <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#service-1" aria-expanded="false" aria-controls="service-1">
+                    <span class="steps__num">01/</span>
+                    <span class="steps__title">Расширяйте портфель услуг без раздувания штата</span>
+                    <span class="steps__icon" aria-hidden="true"></span>
+                </button>
+                <div class="steps__body collapse" id="service-1" data-bs-parent="#stepsServices">
+                    <p>Берём на&nbsp;себя дизайн, препресс и&nbsp;техническое сопровождение заказов&nbsp;— вы&nbsp;предлагаете клиентам больше услуг, не&nbsp;расширяя команду.</p>
+                </div>
+            </div>
+            <div class="steps__item">
+                <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#service-2" aria-expanded="false" aria-controls="service-2">
+                    <span class="steps__num">02/</span>
+                    <span class="steps__title">Дизайн, заточенный под ваше оборудование</span>
+                    <span class="steps__icon" aria-hidden="true"></span>
+                </button>
+                <div class="steps__body collapse" id="service-2" data-bs-parent="#stepsServices">
+                    <p>Готовим макеты с&nbsp;учётом возможностей вашего парка машин, материалов и&nbsp;технологических ограничений.</p>
+                </div>
+            </div>
+            <div class="steps__item">
+                <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#service-3" aria-expanded="false" aria-controls="service-3">
+                    <span class="steps__num">03/</span>
+                    <span class="steps__title">Прозрачность на каждом этапе</span>
+                    <span class="steps__icon" aria-hidden="true"></span>
+                </button>
+                <div class="steps__body collapse" id="service-3" data-bs-parent="#stepsServices">
+                    <p>Согласуем сроки и&nbsp;результат на&nbsp;старте, держим вас в&nbsp;курсе на&nbsp;каждом шаге&nbsp;— от&nbsp;идеи до&nbsp;тиража.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="slogan slogan--first">
+        <img class="slogan__arrow" src="assets/img/arrow.svg" alt="" width="35" height="45">
+        <p class="slogan__text">Превращаем технические риски в&nbsp;безупречный тираж</p>
+    </section>
+
+    <section class="manifest">
+        <p class="manifest__text">
+            Grani&nbsp;— пространство, где <em>вдохновение</em><br class="d-none d-md-inline">
+            обретает <em>форму</em>: соединяем смыслы,<br class="d-none d-md-inline">
+            эстетику и&nbsp;цифровые инструменты, чтобы<br class="d-none d-md-inline">
+            транслировать ХАРАКТЕР бренда<br class="d-none d-md-inline">
+            максимально ТОЧНО и&nbsp;<em>ярко</em>
+        </p>
+    </section>
+
+    <section class="cases" id="cases">
+        <img class="cases__bg" src="assets/img/cases-bottom-bg.svg" alt="" width="1155" height="496">
+        <a class="round-badge cases__badge" href="#cases">
+            <img src="assets/img/badge-cases.svg" alt="Кейсы" width="118" height="136">
+        </a>
+        <h2 class="cases__title section-title">
+            Полиграфический<br>
+            инжиниринг<br>
+            для поставщиков<br>
+            материалов
+        </h2>
+    </section>
+
+    <section class="features features--cases" id="projects">
+        <div class="steps" id="stepsCases">
+            <div class="steps__item">
+                <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#case-1" aria-expanded="false" aria-controls="case-1">
+                    <span class="steps__num">01/</span>
+                    <span class="steps__title">От образцов к&nbsp;продажам</span>
+                    <span class="steps__icon" aria-hidden="true"></span>
+                </button>
+                <div class="steps__body collapse" id="case-1" data-bs-parent="#stepsCases">
+                    <p>Разрабатываем образцы и&nbsp;демонстрационные материалы, которые помогают вашим клиентам увидеть продукт в&nbsp;деле и&nbsp;быстрее принять решение.</p>
+                </div>
+            </div>
+            <div class="steps__item">
+                <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#case-2" aria-expanded="false" aria-controls="case-2">
+                    <span class="steps__num">02/</span>
+                    <span class="steps__title">Берем на&nbsp;себя всю техническую рутину</span>
+                    <span class="steps__icon" aria-hidden="true"></span>
+                </button>
+                <div class="steps__body collapse" id="case-2" data-bs-parent="#stepsCases">
+                    <p>Тестовые печати, подбор режимов, спецификации и&nbsp;документация&nbsp;— готовим всё, что нужно для уверенного запуска материала в&nbsp;производство.</p>
+                </div>
+            </div>
+            <div class="steps__item">
+                <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#case-3" aria-expanded="false" aria-controls="case-3">
+                    <span class="steps__num">03/</span>
+                    <span class="steps__title">Результат</span>
+                    <span class="steps__icon" aria-hidden="true"></span>
+                </button>
+                <div class="steps__body collapse" id="case-3" data-bs-parent="#stepsCases">
+                    <p>Ваш материал говорит сам за&nbsp;себя: типографии понимают, как с&nbsp;ним работать, а&nbsp;заказчики видят его преимущества в&nbsp;готовом тираже.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="slogan slogan--last" id="contacts">
+        <img class="slogan__arrow" src="assets/img/arrow.svg" alt="" width="35" height="45">
+        <p class="slogan__text">Материализуйте свои преимущества:<br> пусть аргументы обретут фактуру</p>
+        <a class="btn-blob btn-blob--gray slogan__btn" href="#contacts"><span>Консультация</span></a>
+    </section>
+
+    <section class="cases-board">
+        <div class="section-label cases-board__label">
+            <img class="section-label__bg" src="assets/img/cases-label-bg.png" alt="" width="676" height="172">
+            <h2 class="section-label__title">Кейсы</h2>
+        </div>
+
+        <div class="cases-gallery" aria-label="Кейсы">
+            <div class="cases-gallery__item cases-gallery__item--1">
+                <img src="assets/img/projects-gallery-bw-2.png" alt="" width="464" height="276">
+            </div>
+            <div class="cases-gallery__item cases-gallery__item--2">
+                <img src="assets/img/projects-gallery-bw-3.png" alt="" width="204" height="276">
+            </div>
+            <div class="cases-gallery__item cases-gallery__item--3">
+                <img src="assets/img/projects-gallery-bw-5.png" alt="" width="204" height="276">
+            </div>
+            <div class="cases-gallery__item cases-gallery__item--4">
+                <img src="assets/img/projects-gallery-bw-6.png" alt="" width="263" height="276">
+            </div>
+        </div>
+
+        <div class="marquee cases-board__marquee cases-board__marquee--top" aria-hidden="true">
+            <div class="marquee__track">
+                <div class="marquee__group">
+                    <span class="marquee__text">Мастерская брендов «Grani»</span>
+                </div>
+                <div class="marquee__group">
+                    <span class="marquee__text">Мастерская брендов «Grani»</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="banner3">
+            <div class="banner3__left">
+                <p class="banner3__lead">Мастерская<br>брендов</p>
+                <p class="banner3__brand">«Grani»</p>
+            </div>
+            <span class="banner3__line" aria-hidden="true"></span>
+            <div class="banner3__card">
+                <img class="banner3__bg" src="assets/img/banner3-bg.png" alt="" width="501" height="336">
+                <p class="banner3__slogan">
+                    <span class="banner3__slogan-line banner3__slogan-line--top">раскрываем</span>
+                    <span class="banner3__slogan-line banner3__slogan-line--mid">
+                        <span class="banner3__slogan-white">все</span>
+                        <span class="banner3__slogan-accent">грани</span>
+                    </span>
+                    <span class="banner3__slogan-line banner3__slogan-line--bot">вашего бизнеса</span>
+                </p>
+            </div>
+        </div>
+
+        <div class="marquee cases-board__marquee cases-board__marquee--bottom" aria-hidden="true">
+            <div class="marquee__track marquee__track--reverse">
+                <div class="marquee__group">
+                    <span class="marquee__text">Мастерская брендов «Grani»</span>
+                </div>
+                <div class="marquee__group">
+                    <span class="marquee__text">Мастерская брендов «Grani»</span>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="cases-board__services-title">Услуги</h2>
+
+        <div class="features features--services">
+            <div class="steps" id="stepsServicesList">
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-1" aria-expanded="false" aria-controls="svc-1">
+                        <span class="steps__num">01/</span>
+                        <span class="steps__title">Создание логотипа</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-1" data-bs-parent="#stepsServicesList">
+                        <p>Разрабатываем узнаваемый знак, который отражает характер бренда и&nbsp;работает в&nbsp;любых носителях.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-2" aria-expanded="false" aria-controls="svc-2">
+                        <span class="steps__num">02/</span>
+                        <span class="steps__title">Брендбук</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-2" data-bs-parent="#stepsServicesList">
+                        <p>Фиксируем правила использования фирменного стиля, чтобы бренд выглядел цельно на&nbsp;всех носителях.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-3" aria-expanded="false" aria-controls="svc-3">
+                        <span class="steps__num">03/</span>
+                        <span class="steps__title">Ребрендинг</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-3" data-bs-parent="#stepsServicesList">
+                        <p>Обновляем визуальный язык бренда, сохраняя узнаваемость и&nbsp;усиливая актуальные смыслы.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-4" aria-expanded="false" aria-controls="svc-4">
+                        <span class="steps__num">04/</span>
+                        <span class="steps__title">Фирменный стиль</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-4" data-bs-parent="#stepsServicesList">
+                        <p>Собираем систему визуальных констант: цвет, типографика, графика и&nbsp;носители.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-5" aria-expanded="false" aria-controls="svc-5">
+                        <span class="steps__num">05/</span>
+                        <span class="steps__title">Создание бренда</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-5" data-bs-parent="#stepsServicesList">
+                        <p>От позиционирования до визуальной системы&nbsp;— выстраиваем бренд с&nbsp;нуля.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-6" aria-expanded="false" aria-controls="svc-6">
+                        <span class="steps__num">06/</span>
+                        <span class="steps__title">Дизайн этикетки</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-6" data-bs-parent="#stepsServicesList">
+                        <p>Создаём этикетки, которые выделяют продукт на&nbsp;полке и&nbsp;учитывают требования печати.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-7" aria-expanded="false" aria-controls="svc-7">
+                        <span class="steps__num">07/</span>
+                        <span class="steps__title">Дизайн упаковки</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-7" data-bs-parent="#stepsServicesList">
+                        <p>Проектируем упаковку как носитель бренда: форма, графика, материалы и&nbsp;технологичность.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-8" aria-expanded="false" aria-controls="svc-8">
+                        <span class="steps__num">08/</span>
+                        <span class="steps__title">Адаптация ИИ идеи в&nbsp;макет</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-8" data-bs-parent="#stepsServicesList">
+                        <p>Превращаем AI-концепты в&nbsp;точные, готовые к&nbsp;производству макеты.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-9" aria-expanded="false" aria-controls="svc-9">
+                        <span class="steps__num">09/</span>
+                        <span class="steps__title">Создание мерча</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-9" data-bs-parent="#stepsServicesList">
+                        <p>Разрабатываем мерч, который усиливает бренд и&nbsp;удобен в&nbsp;производстве.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-10" aria-expanded="false" aria-controls="svc-10">
+                        <span class="steps__num">10/</span>
+                        <span class="steps__title">Нейминг</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-10" data-bs-parent="#stepsServicesList">
+                        <p>Подбираем имя, которое звучит, запоминается и&nbsp;открывает пространство для роста бренда.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-11" aria-expanded="false" aria-controls="svc-11">
+                        <span class="steps__num">11/</span>
+                        <span class="steps__title">Слоган</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-11" data-bs-parent="#stepsServicesList">
+                        <p>Формулируем короткую фразу, которая фиксирует суть и&nbsp;тон коммуникации бренда.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-12" aria-expanded="false" aria-controls="svc-12">
+                        <span class="steps__num">12/</span>
+                        <span class="steps__title">Поддержка типографий</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-12" data-bs-parent="#stepsServicesList">
+                        <p>Берём на&nbsp;себя дизайн, препресс и&nbsp;техническое сопровождение заказов типографии.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-13" aria-expanded="false" aria-controls="svc-13">
+                        <span class="steps__num">13/</span>
+                        <span class="steps__title">Полиграф инжиниринг</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-13" data-bs-parent="#stepsServicesList">
+                        <p>Тестируем материалы и&nbsp;режимы печати, готовим образцы и&nbsp;спецификации для запуска.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-14" aria-expanded="false" aria-controls="svc-14">
+                        <span class="steps__num">14/</span>
+                        <span class="steps__title">Дизайн сайта с&nbsp;0/редизайн</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-14" data-bs-parent="#stepsServicesList">
+                        <p>Проектируем визуальный язык сайта с&nbsp;нуля или обновляем существующий интерфейс.</p>
+                    </div>
+                </div>
+                <div class="steps__item">
+                    <button class="steps__head collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#svc-15" aria-expanded="false" aria-controls="svc-15">
+                        <span class="steps__num">15/</span>
+                        <span class="steps__title">Разработка сайта</span>
+                        <span class="steps__icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="steps__body collapse" id="svc-15" data-bs-parent="#stepsServicesList">
+                        <p>Собираем быстрый, аккуратный и&nbsp;удобный сайт на&nbsp;основе утверждённого дизайна.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a class="btn-blob btn-blob--gray cases-board__btn" href="#contacts"><span>Консультация</span></a>
+    </section>
+
+    <section class="projects-board">
+        <div class="section-label projects-board__label">
+            <img class="section-label__bg" src="assets/img/projects-label-bg.png" alt="" width="676" height="172">
+            <h2 class="section-label__title section-label__title--projects">Проекты</h2>
+        </div>
+
+        <div class="projects-gallery" aria-label="Проекты">
+            <div class="projects-gallery__item projects-gallery__item--1">
+                <img class="projects-gallery__bw" src="assets/img/projects-gallery-bw-1.png" alt="" width="567" height="930">
+                <img class="projects-gallery__color" src="assets/img/projects-gallery-color-1.png" alt="" width="567" height="930">
+            </div>
+            <div class="projects-gallery__item projects-gallery__item--2">
+                <img class="projects-gallery__bw" src="assets/img/projects-gallery-bw-2.png" alt="" width="567" height="567">
+                <img class="projects-gallery__color" src="assets/img/projects-gallery-color-2.png" alt="" width="567" height="567">
+            </div>
+            <div class="projects-gallery__item projects-gallery__item--3">
+                <img class="projects-gallery__bw" src="assets/img/projects-gallery-bw-3.png" alt="" width="567" height="567">
+                <img class="projects-gallery__color" src="assets/img/projects-gallery-color-3.png" alt="" width="567" height="567">
+            </div>
+            <div class="projects-gallery__item projects-gallery__item--4">
+                <img class="projects-gallery__bw" src="assets/img/projects-gallery-bw-4.png" alt="" width="567" height="930">
+                <img class="projects-gallery__color" src="assets/img/projects-gallery-color-4.png" alt="" width="567" height="930">
+            </div>
+            <div class="projects-gallery__item projects-gallery__item--5">
+                <img class="projects-gallery__bw" src="assets/img/projects-gallery-bw-5.png" alt="" width="567" height="567">
+                <img class="projects-gallery__color" src="assets/img/projects-gallery-color-5.png" alt="" width="567" height="567">
+            </div>
+            <div class="projects-gallery__item projects-gallery__item--6">
+                <img class="projects-gallery__bw" src="assets/img/projects-gallery-bw-6.png" alt="" width="567" height="567">
+                <img class="projects-gallery__color" src="assets/img/projects-gallery-color-6.png" alt="" width="567" height="567">
+            </div>
+        </div>
+
+        <a class="btn-blob btn-blob--dark projects-board__btn" href="#contacts"><span>Показать еще</span></a>
+    </section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="assets/script.js"></script>
+</body>
+</html>
